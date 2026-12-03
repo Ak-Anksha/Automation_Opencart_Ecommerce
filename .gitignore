@@ -1,0 +1,34 @@
+
+# Eclipse IDE
+.metadata/
+.classpath
+.project
+.settings/
+
+# IntelliJ and VS Code
+.idea/
+.vscode/
+
+# Maven generated files
+target/
+
+# Test execution output
+test-output/
+logs/
+reports/
+screenshots/
+
+# Log files
+*.log
+*.log.*
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Local credentials
+src/test/resources/config.properties
+
+# Original Excel test data
+/testData/Opencart_LoginData.xlsx
